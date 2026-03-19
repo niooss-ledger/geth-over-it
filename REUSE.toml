@@ -1,0 +1,13 @@
+version = 1
+SPDX-PackageName = "geth-over-it"
+SPDX-PackageSupplier = "LEDGER SAS <hello@ledger.fr>"
+SPDX-PackageDownloadLocation = "http://github.com/Ledger-Donjon/geth-over-it"
+
+[[annotations]]
+path = [
+    ".gitignore",
+    "Cargo.lock",
+    "Cargo.toml",
+]
+SPDX-FileCopyrightText = "2026 LEDGER SAS"
+SPDX-License-Identifier = "MIT"
